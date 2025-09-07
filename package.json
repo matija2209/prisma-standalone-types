@@ -1,0 +1,35 @@
+{
+  "name": "prisma-standalone-types",
+  "version": "1.0.0",
+  "description": "Generate standalone TypeScript interfaces from Prisma schema via JSON Schema",
+  "main": "dist/index.js",
+  "bin": {
+    "prisma-standalone-types": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["prisma", "typescript", "types", "schema", "generator", "standalone", "json-schema"],
+  "author": "Prisma Community",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matija2209/prisma-standalone-types.git"
+  },
+  "bugs": {
+    "url": "https://github.com/matija2209/prisma-standalone-types/issues"
+  },
+  "homepage": "https://github.com/matija2209/prisma-standalone-types#readme",
+  "license": "MIT",
+  "packageManager": "pnpm@10.9.0",
+  "dependencies": {
+    "prisma-json-schema-generator": "^5.1.5",
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
